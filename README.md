@@ -1,16 +1,17 @@
 # 5G Millimeter-Wave Filtennas
 
-This collection includes **three Ansys HFSS projects** for stacked-patch filtering antennas. The first two projects model individual elements. The aerospace project includes a single element and a four-port linear array.
+This collection includes **five Ansys HFSS projects for four papers** on stacked-patch filtering antennas. The aerospace project contains an element and a 1 × 4 array. The dual-polarized design has separate files for the element and the 2 × 2 array.
 
-[Download all three HFSS projects, guides and drawings](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/archive/refs/heads/main.zip)
+[Download all five HFSS projects, guides and drawings](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/archive/refs/heads/main.zip)
 
 | Design guide | HFSS project | Ansys Electronics Desktop | Published −10 dB impedance band |
 | --- | --- | --- | --- |
 | [Compact SIW filtenna](compact-siw.md) | [SIW_DUAL.aedt](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/SIW_DUAL.aedt) | 2023 R1 | 23.49–28.89 GHz · simulated |
 | [Wide-stopband filtenna](wide-stopband.md) | [Filtenna_5G.aedt](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/Filtenna_5G.aedt) | 2020 R1 | 23.07–30.99 GHz · measured |
 | [Aerospace filtenna](aerospace-filtenna.md) | [SIW_DUAL222.aedt (ZIP)](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/SIW_DUAL222.zip) | 2023 R1 | 24.25–29.06 GHz · measured |
+| [Dual-polarized element and 2 × 2 array](dual-polarized.md) | [SIW_DUAL - unit.aedt](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/SIW_DUAL%20-%20unit.aedt) · [SIW_DUAL - array.aedt](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/SIW_DUAL%20-%20array.aedt) | 2018.0 | 25.81–29.85 GHz · element |
 
-Open `HFSSDesign1` in either of the first two projects. For the aerospace antenna, **extract `SIW_DUAL222.zip`** and open `SIW_DUAL222.aedt`. Select **`ok1`** for the element or **`ok10`** for the 1 × 4 array. The bands in the table come from the papers. Run the models locally to generate solution data.
+The compact SIW, wide-stopband and both dual-polarized files use the design name `HFSSDesign1`. Choose the file first. For the aerospace antenna, **extract `SIW_DUAL222.zip`** and open `SIW_DUAL222.aedt`. Select **`ok1`** for the element or **`ok10`** for the 1 × 4 array. The bands in the table come from the papers. Run the models locally to generate solution data.
 
 ## [Compact SIW filtenna](compact-siw.md)
 
@@ -34,8 +35,17 @@ The [project guide](aerospace-filtenna.md) shows the [element stack](aerospace-f
 
 [![Top view of the four-element aerospace filtenna array. The ports run from 4 on the left to 1 on the right.](aerospace-array.svg)](aerospace-filtenna.md#run-the-array)
 
+## [Dual-polarized element and 2 × 2 array](dual-polarized.md)
+
+Two perpendicular feeds excite a common SIW cavity. Slots in the cavity roof couple energy to the stacked patches. The 2 × 2 array uses differential excitation to reduce cross-polarization. The [project guide](dual-polarized.md#array-port-map) maps all eight ports and shows how to select each polarization.
+
+**Before solving the unit**, set `h` from `2mm` to `0mm` in a working copy of `SIW_DUAL - unit.aedt`. This closes the display gaps. The array is already assembled.
+
+[![Exploded view of a dual-polarized filtering element and top view of the 2 × 2 array with 6 mm pitch and eight labeled feed ports.](dual-polarized-array.svg)](dual-polarized.md)
+
 ## Publications
 
 - [Millimeter Wave Filtenna with Compact Size for 5G Applications](https://doi.org/10.1109/iWEM53379.2021.9790547) · IEEE iWEM, 2021
 - [Millimeter-wave filtenna for 5G application with multiple controllable radiation nulls and wide stopband](https://doi.org/10.1002/mop.33951) · *Microwave and Optical Technology Letters*, 2024
 - [Compact Wide Upper Stopband Suppression Filtering Antenna for Aerospace Applications](https://doi.org/10.1109/JMASS.2024.3445257) · IEEE JMASS, 2024
+- [Dual polarized Antenna and Array with Filtering Response and Low Cross Polarization for 5G Millimeter Wave Applications](https://doi.org/10.1109/GSMM53250.2021.9511913) · IEEE GSMM, 2021
