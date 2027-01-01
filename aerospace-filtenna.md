@@ -1,10 +1,19 @@
 # Compact Wide Upper Stopband Suppression Filtering Antenna for Aerospace Applications
 
-[All designs](README.md) · [Read the paper](https://doi.org/10.1109/JMASS.2024.3445257) · [Open the drawing](aerospace-filtenna.svg)
+[All designs](README.md) · [Download the HFSS project (ZIP)](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/SIW_DUAL222.zip) · [Read the paper](https://doi.org/10.1109/JMASS.2024.3445257) · [View the element](aerospace-filtenna.svg)
 
 The **6 × 6 mm** element uses a full-mode substrate-integrated waveguide (FMSIW) cavity beneath two stacked patches. The measured −10 dB impedance band spans **24.25–29.06 GHz**. The design targets unwanted radiation well above that band, with more than **19.1 dB** of measured suppression from **30 to 50 GHz**.
 
-**Model availability.** The collection contains a [related 5 mm SIW design](compact-siw.md). Neither of the two HFSS files reproduces the final element in Fig. 4(d) or the 1 × 4 array in Fig. 18.
+## Open the project
+
+Extract [SIW_DUAL222.zip](SIW_DUAL222.zip) and open **`SIW_DUAL222.aedt`** in Ansys Electronics Desktop. The original project was saved in **2023 R1** and contains **42 HFSS designs**. Start with the two designs below. They share the same dielectric stack.
+
+| Design | Geometry | What to inspect |
+| --- | --- | --- |
+| [`ok1`](#run-the-element) | 6 × 6 mm element, one wave port | Four vertical dumbbells, nested rings and two via fences |
+| [`ok10`](#run-the-array) | 21.84 × 6 mm array, four wave ports | 1 × 4 layout, 5.28 mm pitch along the x-axis and progressive phase |
+
+The drawing below shows the **published element**. Check the [material differences](#materials-in-the-project-and-paper) before comparing a new simulation with the published results.
 
 ![Exploded view and four copper layouts of the 6 mm aerospace filtenna. Four vertical dumbbells join pairs of circular pads on M1 and M2. A perimeter via fence surrounds the patches.](aerospace-filtenna.svg)
 
@@ -17,20 +26,29 @@ This schematic follows Figs. 1–2 and Table II. The exploded view separates the
 3. **Upper stopband.** Each vertical dumbbell consists of two circular pads joined by a blind via through the upper substrate. In Fig. 12, the simulated broadside realized gain at 47 GHz falls from 6.01 dBi without the blind vias to −12.5 dBi with them.
 4. **Perimeter fence.** A separate row of through vias connects the M1 frame to ground on M4. This fence helps suppress surface waves and improve pattern symmetry. The inner via fence forms the cavity wall between M3 and M4.
 
-## Which HFSS file is closest?
+## Run the element
 
-Open [SIW_DUAL.aedt](SIW_DUAL.aedt) → `HFSSDesign1` for the closest available geometry. Its nested rings, slotted driven patch and cavity feed resemble **Ant. III in Fig. 4(c)**. The dimensions and materials differ, so this is a qualitative comparison. See the [compact SIW guide](compact-siw.md) before solving that project.
+1. Select **`ok1`**. The stacked layers are already in place (`h = hh = 0mm`). Check the wave port and radiation boundary, then validate the design.
+2. Analyze **`Setup1`** at 27 GHz and its **`Sweep`**. The discrete sweep saves fields at 150 linearly spaced frequencies from 20 to 50 GHz. Add **26 GHz** and **47 GHz** explicitly in a working copy for exact comparisons at those frequencies.
+3. Plot `dB(S(1,1))` for input matching. Use `Infinite Sphere2` for broadside realized gain and `Infinite Sphere1` for the φ = 0° and 90° cuts.
 
-| Feature | Published aerospace element, Fig. 4(d) | `SIW_DUAL.aedt` |
+## Run the array
+
+![M1 layout of ok10 with a 5.28 mm pitch. Port 4 is at x = −7.92 mm and port 1 is at x = 7.92 mm.](aerospace-array.svg)
+
+1. Select **`ok10`**. The top view shows the port order. Ports 1 through 4 run from right to left, in the negative x-direction.
+2. Check the four wave ports, validate the model and run `Setup1` and `Sweep`. The frequency grid matches `ok1`. Include **26 GHz** explicitly to inspect the pattern in Fig. 18.
+3. In **Edit Sources**, each port has 1 W. The phases for ports 1–4 are `0`, `th`, `2 × th` and `3 × th`. The saved postprocessing variable `th = −135deg` controls the phase increment between adjacent ports. **Set `th = 0deg` for broadside** in a working copy. Use `Infinite Sphere1` for the φ = 0° pattern cut.
+
+## Materials in the project and paper
+
+| Layer | `ok1` and `ok10` | Paper, Section II-A |
 | --- | --- | --- |
-| Board | 6 × 6 mm | 5 × 5 mm |
-| Upper substrate | F4B220, 1.20 mm | RT/duroid 5880, 1.524 mm |
-| Bonding film | Rogers 4450F, 0.248 mm | FR-27, 0.465 mm |
-| Cavity substrate thickness | 0.203 mm | 0.203 mm |
-| M1–M2 parasitic dumbbells | Four | None |
-| M1 frame and through vias to M4 | Present | Absent |
+| Upper substrate | RT/duroid 5880, 1.20 mm, εᵣ = 2.2, tan δ = 0.0009 | F4B220, 1.20 mm, εᵣ = 2.2, tan δ = 0.0009 |
+| Bonding film | FR-27, 0.249 mm, εᵣ = 2.74, loss tangent unspecified | Rogers 4450F, 0.248 mm, εᵣ = 3.52, tan δ = 0.004 |
+| Cavity substrate | RO4003, 0.203 mm, εᵣ = 3.55, tan δ = 0.0027 | RO4003C, 0.203 mm, εᵣ = 3.55, tan δ = 0.001 |
 
-[Filtenna_5G.aedt](wide-stopband.md) also has a 6 × 6 mm footprint. Its probe-fed patch and X-shaped loop distinguish it from the cavity-fed design. The two existing projects correspond to references [29] and [30] in the aerospace paper, respectively.
+The [5 mm SIW element](compact-siw.md) and [probe-fed wide-stopband element](wide-stopband.md) correspond to references [29] and [30] in the paper. Each has a separate HFSS project.
 
 ## Published results
 

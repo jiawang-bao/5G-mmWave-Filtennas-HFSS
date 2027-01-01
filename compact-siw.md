@@ -37,7 +37,7 @@ The paper reports a simulated **−10 dB impedance band of 23.49–28.89 GHz**, 
 
 ## Related paper
 
-The [2024 aerospace filtenna](aerospace-filtenna.md#which-hfss-file-is-closest) cites this work as reference [29]. Its final design adds four vertical dumbbells and an outer via fence.
+The [2024 aerospace filtenna](aerospace-filtenna.md#open-the-project) cites this work as reference [29]. Its final design adds four vertical dumbbells and an outer via fence.
 
 ## Citation
 

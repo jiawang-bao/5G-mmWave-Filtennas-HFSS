@@ -1,16 +1,16 @@
 # 5G Millimeter-Wave Filtennas
 
-Three papers explore how stacked patches and feed structures shape the radiation of 5G filtering antennas. This collection includes **two Ansys HFSS projects** and a [geometry guide for the aerospace filtenna](aerospace-filtenna.md). The final aerospace model is not included.
+This collection includes **three Ansys HFSS projects** for stacked-patch filtering antennas. The first two projects model individual elements. The aerospace project includes a single element and a four-port linear array.
 
-[Download both HFSS projects, all three guides and drawings](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/archive/refs/heads/main.zip)
+[Download all three HFSS projects, guides and drawings](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/archive/refs/heads/main.zip)
 
 | Design guide | HFSS project | Ansys Electronics Desktop | Published −10 dB impedance band |
 | --- | --- | --- | --- |
 | [Compact SIW filtenna](compact-siw.md) | [SIW_DUAL.aedt](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/SIW_DUAL.aedt) | 2023 R1 | 23.49–28.89 GHz · simulated |
 | [Wide-stopband filtenna](wide-stopband.md) | [Filtenna_5G.aedt](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/Filtenna_5G.aedt) | 2020 R1 | 23.07–30.99 GHz · measured |
-| [Aerospace filtenna](aerospace-filtenna.md) | [Related design only](aerospace-filtenna.md#which-hfss-file-is-closest) | — | 24.25–29.06 GHz · measured |
+| [Aerospace filtenna](aerospace-filtenna.md) | [SIW_DUAL222.aedt (ZIP)](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/SIW_DUAL222.zip) | 2023 R1 | 24.25–29.06 GHz · measured |
 
-Both files contain a design named `HFSSDesign1`. Select the project by filename before opening the design. The bands above come from the papers. To generate solution data, run each project locally.
+Open `HFSSDesign1` in either of the first two projects. For the aerospace antenna, **extract `SIW_DUAL222.zip`** and open `SIW_DUAL222.aedt`. Select **`ok1`** for the element or **`ok10`** for the 1 × 4 array. The bands in the table come from the papers. Run the models locally to generate solution data.
 
 ## [Compact SIW filtenna](compact-siw.md)
 
@@ -30,9 +30,9 @@ A probe feeds the lower patch. Two shorting pins, an X-shaped loop and four para
 
 Four vertical dumbbells connect pairs of circular pads on the radiating and driven layers. They help suppress unwanted radiation near 47 GHz. The [paper](https://doi.org/10.1109/JMASS.2024.3445257) reports more than **19.1 dB** of measured upper-stopband suppression from **30 to 50 GHz**.
 
-The [geometry guide](aerospace-filtenna.md#which-hfss-file-is-closest) compares the published 6 × 6 mm element with the 5 × 5 mm design in `SIW_DUAL.aedt`. The two designs share a cavity feed and nested rings. Only the published element has the four dumbbells and the outer via fence.
+The [project guide](aerospace-filtenna.md) shows the [element stack](aerospace-filtenna.svg), compares the saved materials with the paper and explains how to set up broadside excitation. In the array below, port 1 is on the right and adjacent elements are 5.28 mm apart.
 
-[![Exploded view and four copper layouts of the 6 mm aerospace filtenna. Four vertical dumbbells join pairs of circular pads on M1 and M2. A perimeter via fence surrounds the patches.](aerospace-filtenna.svg)](aerospace-filtenna.md)
+[![Top view of the four-element aerospace filtenna array. The ports run from 4 on the left to 1 on the right.](aerospace-array.svg)](aerospace-filtenna.md#run-the-array)
 
 ## Publications
 

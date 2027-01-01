@@ -22,7 +22,7 @@ The project includes nine Optimetrics studies. Run them separately to explore se
 
 ## Related paper
 
-The [2024 aerospace filtenna](aerospace-filtenna.md#which-hfss-file-is-closest) cites this work as reference [30]. It uses a cavity feed on a board of the same size.
+The [2024 aerospace filtenna](aerospace-filtenna.md#open-the-project) cites this work as reference [30]. It uses a cavity feed on a board of the same size.
 
 ## Citation
 
