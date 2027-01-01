@@ -1,6 +1,8 @@
 # 5G Millimeter-Wave Filtennas
 
-> **Noncommercial use only.** [Cite the paper for each design you use](#publications). [License terms](LICENSE.md)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-E97826)](LICENSE.md) [![Citation guide](https://img.shields.io/badge/Citation-Papers-1674B8)](#publications)
+
+For noncommercial use only. Please cite the [paper for each design you use](#publications).
 
 This collection includes **five Ansys HFSS projects for four papers** on stacked-patch filtering antennas. The aerospace project contains an element and a 1 × 4 array. The dual-polarized design has separate files for the element and the 2 × 2 array.
 
@@ -47,9 +49,9 @@ Two perpendicular feeds excite a common SIW cavity. Slots in the cavity roof cou
 
 ## Publications
 
-Cite the paper for each design you use, including when you publish only simulation results. For a guide or drawing, cite the same paper as its design. The [citation file](CITATION.cff) includes full author lists and publication details.
+Please cite the paper associated with each model, guide or drawing you use, including when you report simulation results. The [citation file](CITATION.cff) includes full author lists and publication details.
 
-| Project or design | Required paper |
+| Project or design | Corresponding paper |
 | --- | --- |
 | `SIW_DUAL.aedt` | [Millimeter Wave Filtenna with Compact Size for 5G Applications](https://doi.org/10.1109/iWEM53379.2021.9790547) · IEEE iWEM, 2021 |
 | `Filtenna_5G.aedt` | [Millimeter-wave filtenna for 5G application with multiple controllable radiation nulls and wide stopband](https://doi.org/10.1002/mop.33951) · *Microwave and Optical Technology Letters*, 2024 |
