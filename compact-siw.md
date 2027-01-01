@@ -1,6 +1,6 @@
 # Millimeter Wave Filtenna with Compact Size for 5G Applications
 
-[Both projects](README.md) · [Download the HFSS project](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/SIW_DUAL.aedt) · [View SIW_DUAL.aedt](SIW_DUAL.aedt) · [Read the paper](https://doi.org/10.1109/iWEM53379.2021.9790547)
+[All designs](README.md) · [Download the HFSS project](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/raw/refs/heads/main/SIW_DUAL.aedt) · [View SIW_DUAL.aedt](SIW_DUAL.aedt) · [Read the paper](https://doi.org/10.1109/iWEM53379.2021.9790547)
 
 Open **`HFSSDesign1`** in [SIW_DUAL.aedt](SIW_DUAL.aedt) to explore the **5 × 5 mm filtering antenna**. An SMPM connector feeds a substrate integrated waveguide (SIW) cavity from below. Apertures in the cavity roof couple energy to two stacked patches. The upper patch consists of two square rings and a central pad.
 
@@ -34,6 +34,10 @@ The project contains one HFSS Modal Network design saved in Ansys Electronics De
 Both upper dielectric descriptions specify εᵣ = 2.2 and tan δ = 0.0009. The drawings follow the project dimensions.
 
 The paper reports a simulated **−10 dB impedance band of 23.49–28.89 GHz**, three in-band resonances and two transmission zeros on each side of the passband. The repository includes the original project and report definitions. No new HFSS solve was performed.
+
+## Related paper
+
+The [2024 aerospace filtenna](aerospace-filtenna.md#which-hfss-file-is-closest) cites this work as reference [29]. Its final design adds four vertical dumbbells and an outer via fence.
 
 ## Citation
 
