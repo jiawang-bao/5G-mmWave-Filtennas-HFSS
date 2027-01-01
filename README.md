@@ -1,6 +1,6 @@
 # 5G Millimeter-Wave Filtennas
 
-> **Noncommercial use only.** Credit Jiawang Li and [cite the paper for each design you use](#publications). [License terms](LICENSE.md)
+> **Noncommercial use only.** [Cite the paper for each design you use](#publications). [License terms](LICENSE.md)
 
 This collection includes **five Ansys HFSS projects for four papers** on stacked-patch filtering antennas. The aerospace project contains an element and a 1 × 4 array. The dual-polarized design has separate files for the element and the 2 × 2 array.
 
