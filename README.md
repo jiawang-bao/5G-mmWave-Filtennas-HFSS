@@ -1,5 +1,7 @@
 # 5G Millimeter-Wave Filtennas
 
+> **Noncommercial use only.** Credit Jiawang Li and [cite the paper for each design you use](#publications). [License terms](LICENSE.md)
+
 This collection includes **five Ansys HFSS projects for four papers** on stacked-patch filtering antennas. The aerospace project contains an element and a 1 × 4 array. The dual-polarized design has separate files for the element and the 2 × 2 array.
 
 [Download all five HFSS projects, guides and drawings](https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/archive/refs/heads/main.zip)
@@ -45,7 +47,11 @@ Two perpendicular feeds excite a common SIW cavity. Slots in the cavity roof cou
 
 ## Publications
 
-- [Millimeter Wave Filtenna with Compact Size for 5G Applications](https://doi.org/10.1109/iWEM53379.2021.9790547) · IEEE iWEM, 2021
-- [Millimeter-wave filtenna for 5G application with multiple controllable radiation nulls and wide stopband](https://doi.org/10.1002/mop.33951) · *Microwave and Optical Technology Letters*, 2024
-- [Compact Wide Upper Stopband Suppression Filtering Antenna for Aerospace Applications](https://doi.org/10.1109/JMASS.2024.3445257) · IEEE JMASS, 2024
-- [Dual polarized Antenna and Array with Filtering Response and Low Cross Polarization for 5G Millimeter Wave Applications](https://doi.org/10.1109/GSMM53250.2021.9511913) · IEEE GSMM, 2021
+Cite the paper for each design you use, including when you publish only simulation results. For a guide or drawing, cite the same paper as its design. The [citation file](CITATION.cff) includes full author lists and publication details.
+
+| Project or design | Required paper |
+| --- | --- |
+| `SIW_DUAL.aedt` | [Millimeter Wave Filtenna with Compact Size for 5G Applications](https://doi.org/10.1109/iWEM53379.2021.9790547) · IEEE iWEM, 2021 |
+| `Filtenna_5G.aedt` | [Millimeter-wave filtenna for 5G application with multiple controllable radiation nulls and wide stopband](https://doi.org/10.1002/mop.33951) · *Microwave and Optical Technology Letters*, 2024 |
+| `SIW_DUAL222.zip` · element and array | [Compact Wide Upper Stopband Suppression Filtering Antenna for Aerospace Applications](https://doi.org/10.1109/JMASS.2024.3445257) · IEEE JMASS, 2024 |
+| `SIW_DUAL - unit.aedt` and `SIW_DUAL - array.aedt` | [Dual polarized Antenna and Array with Filtering Response and Low Cross Polarization for 5G Millimeter Wave Applications](https://doi.org/10.1109/GSMM53250.2021.9511913) · IEEE GSMM, 2021 |

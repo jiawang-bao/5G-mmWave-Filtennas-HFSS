@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+message: Cite the paper for each design used. The README maps the files to the references below. A citation to the collection alone is insufficient.
+title: 5G Millimeter-Wave Filtennas
+authors:
+- family-names: Li
+  given-names: Jiawang
+url: https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS
+license-url: https://github.com/jiawang-bao/5G-mmWave-Filtennas-HFSS/blob/main/LICENSE.md
+references:
+- type: conference-paper
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Hu
+    given-names: Yun
+  - family-names: Xiang
+    given-names: Lei
+  - family-names: Jin
+    given-names: Guangwen
+  - family-names: Pan
+    given-names: Zhenyu
+  - family-names: Hong
+    given-names: Wei
+  title: Millimeter Wave Filtenna with Compact Size for 5G Applications
+  year: 2021
+  doi: 10.1109/iWEM53379.2021.9790547
+  collection-title: '2021 IEEE International Workshop on Electromagnetics: Applications and Student Innovation Competition (iWEM)'
+- type: article
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Zhu
+    given-names: Yuanwei
+  - family-names: Hu
+    given-names: Yun
+  - family-names: Hong
+    given-names: Wei
+  title: Millimeter-wave filtenna for 5G application with multiple controllable radiation nulls and wide stopband
+  year: 2024
+  doi: 10.1002/mop.33951
+  journal: Microwave and Optical Technology Letters
+  volume: 66
+  issue: 1
+  start: e33951
+- type: article
+  authors:
+  - family-names: Li
+    given-names: Jiawang
+  - family-names: Shi
+    given-names: Yitong
+  - family-names: Xiang
+    given-names: Lei
+  title: Compact Wide Upper Stopband Suppression Filtering Antenna for Aerospace Applications
+  year: 2024
+  doi: 10.1109/JMASS.2024.3445257
+  journal: IEEE Journal on Miniaturization for Air and Space Systems
+  volume: 5
+  issue: 4
+  start: 211
+  end: 220
+- type: conference-paper
+  authors:
+  - family-names: Li
+    given-names: Jia Wang
+  - family-names: Xiang
+    given-names: Lei
+  - family-names: Hu
+    given-names: Yun
+  - family-names: Hong
+    given-names: Wei
+  title: Dual polarized Antenna and Array with Filtering Response and Low Cross Polarization for 5G Millimeter Wave Applications
+  year: 2021
+  doi: 10.1109/GSMM53250.2021.9511913
+  collection-title: 2021 13th Global Symposium on Millimeter-Waves & Terahertz (GSMM)
